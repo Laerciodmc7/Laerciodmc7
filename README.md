@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Laercio Damacena
+# 👨🏽‍💻 Laercio Damacena
 
 **Sobre mim**
 
